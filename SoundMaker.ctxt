@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=SoundMaker
+comment0.text=\n\ Write\ a\ description\ of\ class\ SoundMaker\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=volume
+comment1.target=void\ volume(int)
+comment2.params=
+comment2.target=SoundMaker()
+comment3.params=
+comment3.target=void\ stopFalling()
+comment4.params=name
+comment4.target=void\ playSound(java.lang.String)
+comment5.params=
+comment5.target=void\ stopAll()
+numComments=6

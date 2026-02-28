@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Screen
+comment0.text=\n\ Write\ a\ description\ of\ class\ FadeOverlay\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=Screen()
+comment2.params=
+comment2.target=void\ fadeIn()
+comment3.params=
+comment3.target=void\ fadeOut()
+comment4.params=
+comment4.target=void\ act()
+numComments=5

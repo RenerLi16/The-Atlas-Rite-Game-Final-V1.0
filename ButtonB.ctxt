@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=ButtonB
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Button1\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=ButtonB()
+comment1.text=\r\n\ Act\ -\ do\ whatever\ the\ Button1\ wants\ to\ do.\ This\ method\ is\ called\ whenever\r\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\r\n
+comment2.params=a\ b\ _pos
+comment2.target=ButtonB(int,\ int,\ pair)
+comment3.params=x
+comment3.target=void\ setPressed(boolean)
+comment4.params=
+comment4.target=void\ act()
+comment5.params=
+comment5.target=void\ press()
+comment6.params=
+comment6.target=void\ leave()
+comment7.params=
+comment7.target=boolean\ getstat()
+comment8.params=
+comment8.target=pair\ getPos()
+numComments=9

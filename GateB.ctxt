@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=GateB
+comment0.text=\n\ Write\ a\ description\ of\ class\ Gate1\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=
+comment1.target=GateB()
+comment1.text=\n\ Act\ -\ do\ whatever\ the\ Gate1\ wants\ to\ do.\ This\ method\ is\ called\ whenever\n\ the\ 'Act'\ or\ 'Run'\ button\ gets\ pressed\ in\ the\ environment.\n
+comment2.params=a\ b
+comment2.target=GateB(int,\ int)
+comment3.params=x
+comment3.target=void\ setFlag(boolean)
+comment4.params=
+comment4.target=void\ act()
+comment5.params=
+comment5.target=void\ open()
+comment6.params=
+comment6.target=void\ close()
+numComments=7

@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=pair
+comment1.params=first\ second
+comment1.target=pair(int,\ int)
+comment2.params=x
+comment2.target=boolean\ equals(pair)
+numComments=3
